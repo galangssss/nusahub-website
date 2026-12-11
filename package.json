@@ -1,0 +1,13 @@
+{
+  "name": "nusahub-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NUSAHub news and research portal",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "check:d1": "wrangler d1 list && wrangler d1 info f080312a-314b-466d-91e7-e297873b39c4"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.0"
+  }
+}
