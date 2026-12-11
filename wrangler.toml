@@ -13,7 +13,7 @@ binding = "AI"
 [[d1_databases]]
 binding = "NEWS_DB"
 database_name = "nusahub-research"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "f080312a-314b-466d-91e7-e297873b39c4"
 migrations_dir = "migrations"
 
 [triggers]
