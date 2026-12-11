@@ -1,0 +1,20 @@
+name = "nusahub-website"
+main = "src/worker.js"
+compatibility_date = "2026-12-11"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "NEWS_DB"
+database_name = "nusahub-research"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["0 */2 * * *"]
